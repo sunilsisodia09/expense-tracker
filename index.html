@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html >
+<head>
+
+    <title>Expense Tracer</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+     <h2> Basic Expense Tracker</h2>
+    <div class="input-section">
+        <input  type="number" id="amountInput" placeholder="Enter amount"/>
+       <button onclick="addExpense()">Add</button>
+    <button onclick="clearAll()">Clear All</button>
+    </div>
+
+    <table id="expenseTable">
+        <thead>
+            <tr>
+                <th>S.No</th>
+                <th>Date & Time</th>
+                <th>Amount</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <div class="total">Total: ₹<span id="total">0</span></div>
+     
+   
+  <script src="index.js">
+   
+  </script>
+</body>
+</html>
